@@ -1,0 +1,10 @@
+[package]
+name = "Rust"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "calc"
+crate-type = ["staticlib"]
+
+[dependencies]
